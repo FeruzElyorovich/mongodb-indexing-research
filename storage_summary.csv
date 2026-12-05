@@ -1,0 +1,4 @@
+configuration,document_count,number_of_indexes,collection_size_MB,storage_size_MB,index_size_MB,total_size_MB
+A_No_Additional_Index,100000,1,17.698,3.859,0.977,4.836
+B_Single_Field_Index,100000,2,17.698,4.297,1.625,5.922
+C_Compound_Index,100000,2,17.698,4.297,1.918,6.215

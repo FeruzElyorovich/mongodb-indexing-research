@@ -1,0 +1,4 @@
+configuration,average_insertion_ms,median_insertion_ms
+A_No_Additional_Index,25.167,27.153
+B_Single_Field_Index,29.986,29.5
+C_Compound_Index,38.688,36.744

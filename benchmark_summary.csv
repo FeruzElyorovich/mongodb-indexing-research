@@ -1,0 +1,7 @@
+configuration,query,average_ms,median_ms,documents_returned
+A_No_Additional_Index,Q1_Department,67.294,64.19,19829
+A_No_Additional_Index,Q2_Department_And_Year,47.226,45.139,5070
+B_Single_Field_Index,Q1_Department,52.815,52.252,19829
+B_Single_Field_Index,Q2_Department_And_Year,32.63,30.985,5070
+C_Compound_Index,Q1_Department,53.205,52.761,19829
+C_Compound_Index,Q2_Department_And_Year,16.944,16.566,5070
